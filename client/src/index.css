@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* * {
+  margin: 0;
+  padding: 0;
+} */
+
+:root {
+  --primary-color: #222831;
+  --text-color: #F2F2F2;
+}
+
+body {
+  background-color: var(--primary-color);
+  color: var(--text-color);
+  min-height: 100vh;
+}
